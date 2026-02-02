@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".screenItemClicked">
+
+    <ImageView
+        android:id="@+id/planeIcon"
+        android:layout_width="397dp"
+        android:layout_height="193dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.695"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.128"
+        app:srcCompat="@drawable/b1" />
+
+    <TextView
+        android:id="@+id/rarity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rarity: Legendary"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.105"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/planeIcon"
+        app:layout_constraintVertical_bias="0.118" />
+
+    <TextView
+        android:id="@+id/yrRelease"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Year Of Release: 1970"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/planeIcon"
+        app:layout_constraintVertical_bias="0.294" />
+
+    <TextView
+        android:id="@+id/Charac"
+        android:layout_width="369dp"
+        android:layout_height="130dp"
+        android:text="Characteristics: Known as the “Queen of the Skies,” it’s famous for its distinctive hump and upper deck. It was the world’s first wide-body jumbo jet and transformed long-haul travel."
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.38"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/planeIcon"
+        app:layout_constraintVertical_bias="0.616" />
+
+    <Button
+        android:id="@+id/prevButton"
+        android:layout_width="241dp"
+        android:layout_height="71dp"
+        android:backgroundTint="#6499C8"
+        android:onClick="goToInfoScreen"
+        android:shadowColor="#6499C8"
+        android:text="Back To Catalog"
+        android:textColor="#F4C232"
+        android:textColorLink="#6499C8"
+        android:textSize="20sp"
+        app:iconTint="#6499C8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Charac"
+        app:layout_constraintVertical_bias="0.576" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

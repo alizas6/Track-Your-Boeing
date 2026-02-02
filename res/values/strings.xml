@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Project3</string>
+
+    <string-array name="listOfPlaneModels">
+        <item>Boeing 747</item>
+        <item>Boeing 777</item>
+        <item>Boeing 787</item>
+        <item>Boeing 767</item>
+        <item>Boeing 757</item>
+        <item>Boeing 737</item>
+    </string-array>
+
+
+    <string-array name="rarityList">
+        <item>Rarity: Legendary</item>
+        <item>Rarity: Epic</item>
+        <item>Rarity: Rare</item>
+        <item>Rarity: Epic</item>
+        <item>Rarity: Rare</item>
+        <item>Rarity: Common</item>
+    </string-array>
+
+    <string-array name="yearReleaseDateList">
+        <item>Year Of Release: 1970</item>
+        <item>Year Of Release: 1995</item>
+        <item>Year Of Release: 2011</item>
+        <item>Year Of Release: 1982</item>
+        <item>Year Of Release: 1982</item>
+        <item>Year Of Release: 1967</item>
+    </string-array>
+
+    <string-array name="characterlisticsList">
+        <item>Characteristics: Known as the “Queen of the Skies,” it’s famous for its distinctive hump and upper deck. It was the world’s first wide-body jumbo jet and transformed long-haul travel.</item>
+        <item>Characteristics: Recognized for its huge twin engines (the largest ever on a commercial jet). It’s a long-range, highly reliable twin-aisle workhorse popular for international routes.</item>
+        <item>Characteristics: Built with composite materials for fuel efficiency and smoother rides. It features advanced aerodynamics, large windows, and quieter engines.</item>
+        <item>Characteristics: A versatile wide-body used for both passenger and cargo operations. It’s known for its reliability and is widely used by airlines and parcel carriers.</item>
+        <item>Characteristics: Known as the "pencil" a narrow-body with powerful engines giving it strong performance and takeoff ability. It’s famous for its long, slender look and ability to operate at challenging airports.</item>
+        <item>Characteristics: The world’s best-selling jetliner, used heavily for short- to medium-haul flights. Known for its efficiency, reliability, and countless variants over decades.</item>
+    </string-array>
+</resources>
